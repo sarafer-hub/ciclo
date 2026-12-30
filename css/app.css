@@ -77,3 +77,9 @@ dialog{max-height:calc(100vh - 80px);max-height:calc(100dvh - 16px)}
   #ficha label.op{min-height:26px}
   #ficha fieldset{gap:0 8px}
 }
+/* celular: Ajustes arriba y las vistas juntas en una sola línea */
+@media(max-width:480px){
+  .vistas::after{content:"";flex-basis:100%;order:1}
+  .vistas>:not(#ajustes){order:2}
+  .vistas .derecha{margin-left:0}
+}
