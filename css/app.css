@@ -66,3 +66,14 @@ td,th{border:1px solid var(--sombra);padding:4px;text-align:center}
 .centro b{font-size:32px}
 .rueda g.dia,.rueda g.dia:focus-visible{outline:none}
 .aviso-texto{margin:8px;line-height:1.5}
+/* dvh descuenta las barras del navegador del celular */
+dialog{max-height:calc(100vh - 80px);max-height:calc(100dvh - 16px)}
+#ficha[open]{display:flex;flex-direction:column;overflow:hidden}
+#ficha .titulo,#ficha .pie{flex:none}
+#ficha .pie{position:static}
+#campos{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:480px){
+  #ficha{font-size:13px}
+  #ficha label.op{min-height:26px}
+  #ficha fieldset{gap:0 8px}
+}
