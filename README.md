@@ -1,6 +1,6 @@
 # Ciclo
 
-Registro del ciclo menstrual, gratuito y de código abierto, con estilo Windows 98.
+Registro del ciclo menstrual, gratuito y con el código a la vista, con estilo Windows 98.
 Funciona sin conexión y tus datos se quedan en tu dispositivo.
 
 ## Qué hace
@@ -21,4 +21,4 @@ No es un dispositivo médico ni un método anticonceptivo. Ver [PRIVACIDAD.md](P
 Sin dependencias. Pruebas: `node --test tests/*.js`.
 Al publicar cambios, sube el número de `CACHE` en `sw.js`.
 
-Autora: Sara Borja (sarafer). Licencia MIT.
+Autora: Sara Borja (sarafer). Licencia [PolyForm Noncommercial 1.0.0](LICENSE): se puede usar, modificar y compartir sin fines comerciales. No se permite venderla.
