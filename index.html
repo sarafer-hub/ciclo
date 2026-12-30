@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es" data-theme="win98">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ciclo</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<main class="ventana">
+  <h1 class="titulo">Ciclo</h1>
+  <div class="barra vistas"><button id="ajustes">Ajustes</button><span class="derecha">Vista:</span><button id="vmes">Mes</button><button id="vanio">Año</button><button id="vciclo">Ciclo</button><button id="vresumen">Resumen</button></div>
+  <div class="barra">
+    <button id="ant" aria-label="Anterior">◀</button>
+    <strong id="mes" aria-live="polite"></strong>
+    <button id="sig" aria-label="Siguiente">▶</button>
+    <button id="hoy">Hoy</button>
+  </div>
+  <div id="calendario"></div>
+  <div class="barra"><button id="pdf" class="derecha" hidden>Descargar reporte PDF</button></div>
+  <p class="estado" id="leyenda"></p>
+  <p class="estado">Tus datos se guardan solo en este dispositivo. No es un dispositivo médico ni un anticonceptivo.</p>
+  <div class="barra"><button id="info" class="derecha">Privacidad y avisos</button></div>
+  <p class="estado" id="aviso" role="alert" hidden></p>
+</main>
+<dialog id="ficha" class="ventana">
+  <h2 class="titulo" id="fecha"></h2>
+  <div id="campos"></div>
+  <div class="barra pie"><button id="limpiar">Limpiar día</button><button id="cancelar">Cancelar</button><button id="guardar" class="derecha">Guardar</button></div>
+</dialog>
+<dialog id="dajustes" class="ventana">
+  <h2 class="titulo">Ajustes</h2>
+  <p><label>Método anticonceptivo<select id="metodo"><option value="">Ninguno</option><option value="pastillas">Pastillas anticonceptivas</option><option value="diu-hormonal">DIU hormonal</option><option value="diu-cobre">DIU de cobre</option><option value="implante">Implante (Jadelle)</option><option value="inyeccion">Inyección</option><option value="anillo">Anillo</option><option value="parche">Parche</option></select></label></p>
+  <p><label class="op"><input type="checkbox" id="predicciones">Mostrar predicciones futuras</label></p>
+  <fieldset><legend>Mis datos</legend><button id="exportar">Guardar copia</button><button id="csv">Exportar CSV</button><label>Restaurar copia <input type="file" id="importar" accept=".json,application/json"></label><button id="borrartodo">Borrar todo</button></fieldset>
+  <div class="barra"><button id="acancelar">Cancelar</button><button id="aguardar" class="derecha">Guardar</button></div>
+</dialog>
+<dialog id="dinfo" class="ventana">
+  <h2 class="titulo">Privacidad y avisos</h2>
+  <div class="aviso-texto">
+    <p>Tus registros se guardan solo en este dispositivo. No hay cuentas, servidores propios ni analíticas. El sitio está alojado en GitHub Pages, que puede registrar datos de la visita, como la dirección IP.</p>
+    <p>Si borras los datos del navegador o desinstalas la app, puedes perder el registro. Guarda copias desde Ajustes. Las copias y reportes no van cifrados.</p>
+    <p>No es un dispositivo médico, no diagnostica y no sirve como anticonceptivo. Las fechas previstas son estimaciones.</p>
+  </div>
+  <form method="dialog" class="barra"><button class="derecha">Cerrar</button></form>
+</dialog>
+<dialog id="confirmar" class="ventana">
+  <h2 class="titulo">Cancelar</h2>
+  <p>¿Estás seguro que deseas cancelar? Se perderán los cambios.</p>
+  <div class="barra"><button id="seguir">Seguir editando</button><button id="descartar" class="derecha">Sí, cancelar</button></div>
+</dialog>
+<script src="js/store.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/ui-day.js"></script>
+<script src="js/ui-year.js"></script>
+<script src="js/ui-cycle.js"></script>
+<script src="js/ui-month.js"></script>
+<script src="js/ui-settings.js"></script>
+<script src="js/respaldo.js"></script>
+<script src="js/pdf.js"></script>
+</body>
+</html>
